@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Lumina Beauty Studio | Demo Salon Website</title>
+  <meta name="description" content="Demo website design for a beauty salon: services, reviews, location map and WhatsApp booking. Sample project by Muhammad Shafqat." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#231C18" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <!-- Replace with your real live domain once hosted -->
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lumina Beauty Studio | Demo Salon Website" />
+  <meta property="og:description" content="Sample beauty salon website with services, reviews, map and WhatsApp booking." />
+  <meta property="og:site_name" content="Lumina Beauty Studio" />
+  <meta property="og:locale" content="en_KW" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lumina Beauty Studio | Demo" />
+  <meta name="twitter:description" content="Sample beauty salon website with WhatsApp booking." />
+
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" /></noscript>
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data (JSON-LD) for Google Rich Results -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Lumina Beauty Studio",
+  "description": "Demo beauty salon website design with services, reviews, location map and WhatsApp booking.",
+  "telephone": "+0000000000",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sample Street",
+    "addressLocality": "Your City"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "10:00",
+      "closes": "20:00"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <!-- Top Info Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Sample Street, Your City · Open Daily until 8:00 PM</span>
+      <a href="tel:+0000000000" class="topbar-phone">Call / WhatsApp: +000 0000 0000</a>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Lumina Beauty Studio Home">
+        <span class="brand-mark">L</span>
+        <div class="brand-text">
+          <span class="brand-name">Lumina Beauty Studio</span>
+          <span class="brand-sub">Your City · Demo</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Location</a>
+        <a href="#booking" class="nav-link nav-booking-tab">Book via WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="rating-pill">
+            <span class="stars" aria-label="4.8 out of 5 stars">★★★★★</span>
+            <span><strong>4.8</strong> Sample client rating · Your City</span>
+          </div>
+
+          <h1 id="hero-heading">
+            Timeless Beauty &amp; Calm Elegance in the Heart of <em>Your City</em>
+          </h1>
+
+          <p class="hero-lead">
+            Welcome to <strong>Lumina Beauty Studio</strong>—a warm, quiet beauty sanctuary trusted by loyal clients for expert hair colour, skilled stylists, and genuinely attentive care.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary">Book Appointment on WhatsApp</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Kuwait+City" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              Get Directions
+            </a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Customer Review Highlights">
+            <li><strong>Skilled Staff</strong> · 8+ mentions</li>
+            <li><strong>Quiet Experience</strong> · Relaxing ambiance</li>
+            <li><strong>Hair Colour</strong> · Custom tones</li>
+            <li><strong>Friendly Team</strong> · Personal care</li>
+          </ul>
+        </div>
+
+        <!-- Luxury Salon Interior Artwork (Zero broken links; replace with real photo anytime) -->
+        <figure class="hero-visual">
+<svg viewBox="0 0 640 500" class="salon-illustration" role="img" aria-label="Elegant beauty salon interior with arched gold-framed mirrors, velvet styling chairs and warm pendant lanterns">
+<defs>
+<linearGradient id="ksWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8F1E6"/><stop offset="1" stop-color="#EAD9C2"/></linearGradient>
+<linearGradient id="ksFloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3CDB0"/><stop offset="1" stop-color="#C9A97F"/></linearGradient>
+<linearGradient id="ksGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8C783"/><stop offset="1" stop-color="#A9772B"/></linearGradient>
+<linearGradient id="ksMirror" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DDE6E8"/></linearGradient>
+<linearGradient id="ksVelvet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A5636C"/><stop offset="1" stop-color="#6B3440"/></linearGradient>
+<linearGradient id="ksCounter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFBF3"/><stop offset="1" stop-color="#EFE2CE"/></linearGradient>
+<radialGradient id="ksGlow"><stop offset="0" stop-color="#FFE3A3" stop-opacity=".75"/><stop offset="1" stop-color="#FFE3A3" stop-opacity="0"/></radialGradient>
+<clipPath id="ksClip0"><path d="M72,300V152A58 58 0 0 1 188,152V300Z"/></clipPath>
+<clipPath id="ksClip1"><path d="M262,300V152A58 58 0 0 1 378,152V300Z"/></clipPath>
+<clipPath id="ksClip2"><path d="M452,300V152A58 58 0 0 1 568,152V300Z"/></clipPath>
+</defs>
+<rect width="640" height="500" fill="url(#ksWall)"/>
+<rect y="380" width="640" height="120" fill="url(#ksFloor)"/>
+<g stroke="#B9976C" stroke-opacity=".35" stroke-width="1"><path d="M0 420H640M0 460H640M160 380L90 500M320 380V500M480 380L550 500"/></g>
+<rect width="640" height="24" fill="#2B221D"/>
+<g fill="url(#ksGold)">
+<path d="M20 6l7 6-7 6-7-6z"/>
+<path d="M60 6l7 6-7 6-7-6z"/>
+<path d="M100 6l7 6-7 6-7-6z"/>
+<path d="M140 6l7 6-7 6-7-6z"/>
+<path d="M180 6l7 6-7 6-7-6z"/>
+<path d="M220 6l7 6-7 6-7-6z"/>
+<path d="M260 6l7 6-7 6-7-6z"/>
+<path d="M300 6l7 6-7 6-7-6z"/>
+<path d="M340 6l7 6-7 6-7-6z"/>
+<path d="M380 6l7 6-7 6-7-6z"/>
+<path d="M420 6l7 6-7 6-7-6z"/>
+<path d="M460 6l7 6-7 6-7-6z"/>
+<path d="M500 6l7 6-7 6-7-6z"/>
+<path d="M540 6l7 6-7 6-7-6z"/>
+<path d="M580 6l7 6-7 6-7-6z"/>
+<path d="M620 6l7 6-7 6-7-6z"/>
+</g><rect y="24" width="640" height="3" fill="url(#ksGold)"/>
+<circle cx="225" cy="92" r="46" fill="url(#ksGlow)"/><path d="M225 27V62" stroke="#A9772B" stroke-width="2"/><rect x="219" y="60" width="12" height="6" rx="2" fill="url(#ksGold)"/><path d="M225 66l15 24-15 28-15-28z" fill="url(#ksGold)"/><path d="M225 74l8 16-8 18-8-18z" fill="#FFF0C8"/>
+<circle cx="415" cy="92" r="46" fill="url(#ksGlow)"/><path d="M415 27V62" stroke="#A9772B" stroke-width="2"/><rect x="409" y="60" width="12" height="6" rx="2" fill="url(#ksGold)"/><path d="M415 66l15 24-15 28-15-28z" fill="url(#ksGold)"/><path d="M415 74l8 16-8 18-8-18z" fill="#FFF0C8"/>
+<path d="M65,300V152A65 65 0 0 1 195,152V300Z" fill="url(#ksGold)"/><path d="M72,300V152A58 58 0 0 1 188,152V300Z" fill="url(#ksMirror)"/><g clip-path="url(#ksClip0)" fill="#FFFFFF" fill-opacity=".7"><path d="M90,300L140,90L156,90L106,300Z"/><path d="M144,300L174,120L182,120L152,300Z"/></g>
+<path d="M255,300V152A65 65 0 0 1 385,152V300Z" fill="url(#ksGold)"/><path d="M262,300V152A58 58 0 0 1 378,152V300Z" fill="url(#ksMirror)"/><g clip-path="url(#ksClip1)" fill="#FFFFFF" fill-opacity=".7"><path d="M280,300L330,90L346,90L296,300Z"/><path d="M334,300L364,120L372,120L342,300Z"/></g>
+<path d="M445,300V152A65 65 0 0 1 575,152V300Z" fill="url(#ksGold)"/><path d="M452,300V152A58 58 0 0 1 568,152V300Z" fill="url(#ksMirror)"/><g clip-path="url(#ksClip2)" fill="#FFFFFF" fill-opacity=".7"><path d="M470,300L520,90L536,90L486,300Z"/><path d="M524,300L554,120L562,120L532,300Z"/></g>
+<rect x="14" y="300" width="612" height="14" rx="3" fill="url(#ksGold)"/><rect x="18" y="300" width="604" height="10" rx="3" fill="url(#ksCounter)"/><rect x="26" y="314" width="588" height="62" fill="#F3E7D4"/><g stroke="#C9A97F" stroke-width="1.5" fill="none">
+<rect x="40" y="324" width="80" height="42" rx="4"/>
+<rect x="136" y="324" width="80" height="42" rx="4"/>
+<rect x="232" y="324" width="80" height="42" rx="4"/>
+<rect x="328" y="324" width="80" height="42" rx="4"/>
+<rect x="424" y="324" width="80" height="42" rx="4"/>
+<rect x="520" y="324" width="80" height="42" rx="4"/>
+</g>
+<rect x="82" y="268" width="12" height="32" rx="3" fill="#C99A4B"/><rect x="84" y="262" width="8" height="8" rx="2" fill="#6B3440"/><circle cx="104" cy="289" r="11" fill="#E9DCC8" stroke="#B48335"/><rect x="156" y="276" width="16" height="24" rx="3" fill="#8A5E1B"/><path d="M160 276l-3-14M164 276v-18M168 276l3-14" stroke="#6B3440" stroke-width="2"/>
+<rect x="272" y="268" width="12" height="32" rx="3" fill="#C99A4B"/><rect x="274" y="262" width="8" height="8" rx="2" fill="#6B3440"/><circle cx="294" cy="289" r="11" fill="#E9DCC8" stroke="#B48335"/><rect x="346" y="276" width="16" height="24" rx="3" fill="#8A5E1B"/><path d="M350 276l-3-14M354 276v-18M358 276l3-14" stroke="#6B3440" stroke-width="2"/>
+<rect x="462" y="268" width="12" height="32" rx="3" fill="#C99A4B"/><rect x="464" y="262" width="8" height="8" rx="2" fill="#6B3440"/><circle cx="484" cy="289" r="11" fill="#E9DCC8" stroke="#B48335"/><rect x="536" y="276" width="16" height="24" rx="3" fill="#8A5E1B"/><path d="M540 276l-3-14M544 276v-18M548 276l3-14" stroke="#6B3440" stroke-width="2"/>
+<ellipse cx="130" cy="468" rx="46" ry="9" fill="#5E4028" fill-opacity=".22"/><rect x="98" y="352" width="64" height="62" rx="22" fill="url(#ksVelvet)"/><rect x="106" y="360" width="48" height="46" rx="16" fill="none" stroke="#C48A92" stroke-opacity=".5"/><rect x="92" y="410" width="76" height="22" rx="11" fill="#5E2D38"/><rect x="125" y="432" width="10" height="28" fill="url(#ksGold)"/><ellipse cx="130" cy="462" rx="30" ry="7" fill="url(#ksGold)"/>
+<ellipse cx="320" cy="468" rx="46" ry="9" fill="#5E4028" fill-opacity=".22"/><rect x="288" y="352" width="64" height="62" rx="22" fill="url(#ksVelvet)"/><rect x="296" y="360" width="48" height="46" rx="16" fill="none" stroke="#C48A92" stroke-opacity=".5"/><rect x="282" y="410" width="76" height="22" rx="11" fill="#5E2D38"/><rect x="315" y="432" width="10" height="28" fill="url(#ksGold)"/><ellipse cx="320" cy="462" rx="30" ry="7" fill="url(#ksGold)"/>
+<ellipse cx="510" cy="468" rx="46" ry="9" fill="#5E4028" fill-opacity=".22"/><rect x="478" y="352" width="64" height="62" rx="22" fill="url(#ksVelvet)"/><rect x="486" y="360" width="48" height="46" rx="16" fill="none" stroke="#C48A92" stroke-opacity=".5"/><rect x="472" y="410" width="76" height="22" rx="11" fill="#5E2D38"/><rect x="505" y="432" width="10" height="28" fill="url(#ksGold)"/><ellipse cx="510" cy="462" rx="30" ry="7" fill="url(#ksGold)"/>
+<rect x="20" y="424" width="28" height="40" rx="5" fill="#B48335"/><g fill="#5F7F5B"><path d="M34 424C4 390 12 350 30 330 36 370 38 400 34 424z"/><path d="M34 424C60 392 58 360 44 346 36 380 34 424z" fill="#6F916A"/></g>
+<rect x="592" y="424" width="28" height="40" rx="5" fill="#B48335"/><g fill="#5F7F5B"><path d="M606 424C636 390 628 350 610 330 604 370 602 400 606 424z"/><path d="M606 424C580 392 582 360 596 346 604 380 606 424z" fill="#6F916A"/></g>
+<rect x="190" y="470" width="260" height="26" rx="13" fill="#231C18"/><text x="320" y="487" text-anchor="middle" font-family="Georgia,serif" font-size="12" letter-spacing="2.5" fill="#F2E6D5">LUMINA BEAUTY STUDIO · YOUR CITY</text></svg>
+          <figcaption class="visual-caption">
+            Illustrative interior · Demo design · Warm, quiet &amp; welcoming atmosphere
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Signature Treatments</span>
+          <h2 id="services-heading">Beauty Services Tailored to You</h2>
+          <p>From vibrant custom hair colour to relaxing self-care rituals, every appointment is handled by skilled, attentive specialists.</p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="service-tabs" role="tablist" aria-label="Service Categories">
+          <button class="tab-btn active" data-filter="all" role="tab" aria-selected="true">All Services</button>
+          <button class="tab-btn" data-filter="hair" role="tab" aria-selected="false">Hair &amp; Colour</button>
+          <button class="tab-btn" data-filter="beauty" role="tab" aria-selected="false">Makeup &amp; Skin</button>
+          <button class="tab-btn" data-filter="nails" role="tab" aria-selected="false">Nails &amp; Care</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <article class="service-card" data-category="hair">
+            <div class="service-badge">Most Popular</div>
+            <h3>Custom Hair Colour &amp; Highlights</h3>
+            <p>Rich brunettes, luminous balayage, root touch-ups, and ammonia-gentle glosses formulated for healthy shine.</p>
+            <button class="service-book-link" data-service="Custom Hair Colour & Highlights">Book on WhatsApp →</button>
+          </article>
+
+          <article class="service-card" data-category="hair">
+            <h3>Precision Haircut &amp; Blowdry</h3>
+            <p>Tailored cuts, layered styling, and long-lasting blowout volume suited to your hair texture.</p>
+            <button class="service-book-link" data-service="Precision Haircut & Blowdry">Book on WhatsApp →</button>
+          </article>
+
+          <article class="service-card" data-category="hair">
+            <h3>Keratin &amp; Deep Hair Therapy</h3>
+            <p>Nourishing smoothing and moisture treatments designed to protect hair from Gulf humidity and heat.</p>
+            <button class="service-book-link" data-service="Keratin & Deep Hair Therapy">Book on WhatsApp →</button>
+          </article>
+
+          <article class="service-card" data-category="beauty">
+            <h3>Occasion &amp; Evening Makeup</h3>
+            <p>Soft glam or classic Gulf evening makeup crafted to look flawless in person and in photography.</p>
+            <button class="service-book-link" data-service="Occasion & Evening Makeup">Book on WhatsApp →</button>
+          </article>
+
+          <article class="service-card" data-category="beauty">
+            <h3>Rejuvenating Facial &amp; Threading</h3>
+            <p>Soothing skin hydration, brow shaping, and gentle threading performed in a calm, unhurried setting.</p>
+            <button class="service-book-link" data-service="Rejuvenating Facial & Threading">Book on WhatsApp →</button>
+          </article>
+
+          <article class="service-card" data-category="nails">
+            <h3>Manicure, Pedicure &amp; Spa Care</h3>
+            <p>Clean cuticle care, relaxing hand &amp; foot massage, and classic or gel polish finishes.</p>
+            <button class="service-book-link" data-service="Manicure, Pedicure & Spa Care">Book on WhatsApp →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-tinted" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-card">
+          <span class="eyebrow">Our Story</span>
+          <h2 id="about-heading">Passion &amp; Personal Care in Every Visit</h2>
+          <p>
+            <strong>Lumina Beauty Studio</strong> is more than a beauty stop—it is a neighborhood sanctuary where clients return year after year for care they can trust.
+          </p>
+          <p>
+            Led with genuine passion by our owner and supported by a friendly, experienced team, we focus on unhurried quality, transparent appointment scheduling, and a peaceful atmosphere where you always feel looked after.
+          </p>
+        </div>
+
+        <div class="stats-grid" aria-label="Salon Highlights">
+          <div class="stat-box">
+            <span class="stat-number">4.8 ★</span>
+            <span class="stat-label">Sample Client Rating</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number">8:00 PM</span>
+            <span class="stat-label">Open Daily Until</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-number">Your City</span>
+            <span class="stat-label">Sample Location</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section" id="reviews" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Client Reviews</span>
+          <h2 id="reviews-heading">What Our Clients Say</h2>
+          <p>Sample testimonials shown for demonstration purposes.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">
+              “Lovely atmosphere and a very friendly team. My hair colour came out exactly the way I wanted. Highly recommended!”
+            </p>
+            <footer class="review-author">
+              <strong>Sample Client A</strong>
+              <span>Sample Review · Regular Client</span>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">
+              “Relaxing, clean and professional. Booking on WhatsApp was quick and easy, and the staff made me feel special.”
+            </p>
+            <footer class="review-author">
+              <strong>Sample Client B</strong>
+              <span>Sample Review · Loyal Client</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated WhatsApp Booking Tab / Section -->
+    <section class="section booking-section" id="booking" aria-labelledby="booking-heading">
+      <div class="container booking-wrapper">
+        <div class="booking-info">
+          <span class="eyebrow eyebrow-light">Direct Booking Tab</span>
+          <h2 id="booking-heading">Book Your Visit Directly on WhatsApp</h2>
+          <p>
+            Reserve your preferred time slot in seconds—your request goes straight to our official salon WhatsApp (<strong>+000 0000 0000</strong>) so our team can confirm promptly and keep your visit smooth and wait-free.
+          </p>
+
+          <ul class="booking-perks">
+            <li>Instant pre-filled WhatsApp message</li>
+            <li>Request your preferred service &amp; time before 8:00 PM</li>
+            <li>Fast confirmation directly with our reception</li>
+          </ul>
+
+          <div class="direct-wa-box">
+            <span>Prefer to chat right away?</span>
+            <a href="https://wa.me/0000000000?text=Hello%20Lumina%20Beauty%20Studio%2C%20I%20would%20like%20to%20inquire%20about%20booking%20an%20appointment." target="_blank" rel="noopener noreferrer" class="btn btn-wa-ghost">
+              Open WhatsApp Chat (+000 0000 0000)
+            </a>
+          </div>
+        </div>
+
+        <form class="booking-form" id="whatsappBookingForm">
+          <h3>Appointment Details</h3>
+
+          <div class="form-group">
+            <label for="clientName">Your Name *</label>
+            <input type="text" id="clientName" autocomplete="name" name="clientName" placeholder="e.g., Amina Al-Sabah" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="clientPhone">Your Phone / WhatsApp</label>
+              <input type="tel" id="clientPhone" autocomplete="tel" inputmode="tel" name="clientPhone" placeholder="+000 0000 0000" />
+            </div>
+            <div class="form-group">
+              <label for="serviceSelect">Select Service *</label>
+              <select id="serviceSelect" name="serviceSelect" required>
+                <option value="">Choose a service...</option>
+                <option value="Custom Hair Colour & Highlights">Custom Hair Colour &amp; Highlights</option>
+                <option value="Precision Haircut & Blowdry">Precision Haircut &amp; Blowdry</option>
+                <option value="Keratin & Deep Hair Therapy">Keratin &amp; Deep Hair Therapy</option>
+                <option value="Occasion & Evening Makeup">Occasion &amp; Evening Makeup</option>
+                <option value="Rejuvenating Facial & Threading">Rejuvenating Facial &amp; Threading</option>
+                <option value="Manicure, Pedicure & Spa Care">Manicure, Pedicure &amp; Spa Care</option>
+                <option value="Multiple Services / Bridal Package">Multiple Services / Bridal Package</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="preferredDate">Preferred Date *</label>
+              <input type="date" id="preferredDate" name="preferredDate" required />
+            </div>
+            <div class="form-group">
+              <label for="preferredTime">Preferred Time (Closes 8 PM) *</label>
+              <select id="preferredTime" name="preferredTime" required>
+                <option value="">Choose a time...</option>
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="11:00 AM">11:00 AM</option>
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="1:00 PM">1:00 PM</option>
+                <option value="2:00 PM">2:00 PM</option>
+                <option value="3:00 PM">3:00 PM</option>
+                <option value="4:00 PM">4:00 PM</option>
+                <option value="5:00 PM">5:00 PM</option>
+                <option value="6:00 PM">6:00 PM</option>
+                <option value="7:00 PM">7:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingNotes">Notes or Stylist Request (Optional)</label>
+            <textarea id="bookingNotes" name="bookingNotes" rows="3" placeholder="e.g., Need services finished within 90 minutes, or request a specific stylist..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-whatsapp-submit">
+            Send Booking Directly to WhatsApp →
+          </button>
+          <p class="form-helper">Clicking submit opens WhatsApp with your booking summary pre-filled.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ Section (Great for SEO & Voice Search) -->
+    <section class="section" aria-labelledby="faq-heading">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="eyebrow">Helpful Info</span>
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Where is Lumina Beauty Studio located?</summary>
+            <p>We are located in <strong>Sample Street, Your City</strong>.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What are Lumina Beauty Studio’s opening hours?</summary>
+            <p>We are open daily and close at <strong>8:00 PM</strong>. We recommend booking in advance via WhatsApp so our staff can accommodate your schedule smoothly.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I book an appointment via WhatsApp?</summary>
+            <p>Simply fill out the <strong>Book via WhatsApp</strong> tab above with your desired service, date, and time, and click "Send Booking Directly to WhatsApp" to message <strong>+000 0000 0000</strong> immediately.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section class="section section-tinted" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow">Visit Us</span>
+          <h2 id="contact-heading">Find Lumina Beauty Studio</h2>
+          <dl class="contact-details">
+            <div>
+              <dt>Address</dt>
+              <dd>Sample Street, Your City</dd>
+            </div>
+            <div>
+              <dt>Area</dt>
+              <dd>Your City</dd>
+            </div>
+            <div>
+              <dt>Hours</dt>
+              <dd>Open Daily · Closes 8:00 PM</dd>
+            </div>
+            <div>
+              <dt>Phone &amp; WhatsApp</dt>
+              <dd><a href="tel:+0000000000">+000 0000 0000</a></dd>
+            </div>
+          </dl>
+
+          <div class="contact-buttons">
+            <a href="https://www.google.com/maps/search/?api=1&query=Kuwait+City" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Open in Google Maps
+            </a>
+            <a href="tel:+0000000000" class="btn btn-outline">Call Salon</a>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <iframe
+            title="Lumina Beauty Studio location map"
+            src="https://maps.google.com/maps?q=Kuwait+City&z=11&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Lumina Beauty Studio</strong> · Sample Street, Your City · Demo website by Muhammad Shafqat
+      </div>
+      <div>
+        <a href="#booking">Book via WhatsApp (+000 0000 0000)</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick WhatsApp Button -->
+  <a href="#booking" class="floating-wa" aria-label="Book an appointment on WhatsApp">
+    <span aria-hidden="true">💬</span> Book WhatsApp
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
